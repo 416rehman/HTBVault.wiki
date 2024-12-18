@@ -13,7 +13,7 @@ export TARGET=<Target_IP>
 # Velociraptor login
 admin:admin
 # Windos Targets
-Administrator@P3n#31337@LOG
+Administrator:P3n#31337@LOG
 # Linux Targets
-root@P3n#31337@LOG
+root:P3n#31337@LOG
 ```
