@@ -12,4 +12,8 @@ export TARGET=<Target_IP>
 ```bash
 # Velociraptor login
 admin:admin
+# Windos Targets
+Administrator:
+# Linux Targets
+root:P3n#31337@LOG
 ```
