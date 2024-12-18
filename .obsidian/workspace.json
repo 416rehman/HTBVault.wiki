@@ -13,13 +13,13 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Notes/Auth.md",
+                "file": "Notes/Common Info.md",
                 "mode": "source",
                 "backlinks": false,
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Auth"
+              "title": "Common Info"
             }
           }
         ]
@@ -134,7 +134,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Notes/Auth.md",
+                "file": "Notes/Common Info.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -144,7 +144,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for Auth"
+              "title": "Backlinks for Common Info"
             }
           },
           {
@@ -153,12 +153,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Notes/Auth.md",
+                "file": "Notes/Common Info.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Outgoing links from Auth"
+              "title": "Outgoing links from Common Info"
             }
           },
           {
@@ -180,10 +180,10 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Notes/Auth.md"
+                "file": "Notes/Common Info.md"
               },
               "icon": "lucide-list",
-              "title": "Outline of Auth"
+              "title": "Outline of Common Info"
             }
           }
         ],
@@ -214,7 +214,7 @@
     "_Sidebar.md",
     "Home.md",
     "README.md",
-    "Notes/Auth.md",
+    "Notes/Common Info.md",
     "Drawings/hi.excalidraw.md",
     "Notes/Untitled Kanban.md",
     "Boards/Untitled Kanban.md",

@@ -5,7 +5,7 @@ This is an Obsidian Vault repository to store my notes.
 ## Notes
 
 
- - [[Auth]]
+ - [[Common Info]]
 
 
 ## Drawings
