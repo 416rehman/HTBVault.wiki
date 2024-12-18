@@ -1,5 +1,5 @@
 ```bash
-# Connect via provided OpenVPN config
+# To interact with the target box, connect via provided OpenVPN config
 openvpn --config academy-regular.ovpn
 ```
 
