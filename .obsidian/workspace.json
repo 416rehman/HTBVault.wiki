@@ -13,13 +13,13 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Notes/Hello.md",
+                "file": "Notes/Auth.md",
                 "mode": "source",
                 "backlinks": false,
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Hello"
+              "title": "Auth"
             }
           }
         ]
@@ -134,7 +134,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Notes/Hello.md",
+                "file": "Notes/Auth.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -144,7 +144,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for Hello"
+              "title": "Backlinks for Auth"
             }
           },
           {
@@ -153,12 +153,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Notes/Hello.md",
+                "file": "Notes/Auth.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Outgoing links from Hello"
+              "title": "Outgoing links from Auth"
             }
           },
           {
@@ -180,10 +180,10 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Notes/Hello.md"
+                "file": "Notes/Auth.md"
               },
               "icon": "lucide-list",
-              "title": "Outline of Hello"
+              "title": "Outline of Auth"
             }
           }
         ],
@@ -214,7 +214,7 @@
     "_Sidebar.md",
     "Home.md",
     "README.md",
-    "Notes/Hello.md",
+    "Notes/Auth.md",
     "Drawings/hi.excalidraw.md",
     "Notes/Untitled Kanban.md",
     "Boards/Untitled Kanban.md",
