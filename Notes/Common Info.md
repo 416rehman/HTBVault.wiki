@@ -9,11 +9,11 @@ openvpn --config academy-regular.ovpn
 export TARGET=<Target_IP>
 ```
 # Creds
-```bash
+```c
 # Velociraptor login
 admin:admin
 # Windos Targets
-Administrator:
+Administrator:P3n#31337@LOG
 # Linux Targets
 root:P3n#31337@LOG
 ```
